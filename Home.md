@@ -12,5 +12,5 @@ AI-health wiki에서는 용어, 개념, 필요성, 효과, 방법 등을 알 수
 * [[API 사용법 명세서|API-Specification]]
 
 ### 📞 지원 및 소통
-* [Discussions 게시판 바로가기] https://github.com/etritgkang/AI-health
-* AI-health 무병장수 100세 건강 생활을 위한 Discussions https://github.com/etritgkang/AI-health/discussions/1
+* [AI-health README] https://github.com/etritgkang/AI-health
+* [AI-health 무병장수 100세 건강 생활을 위한 Discussions] https://github.com/etritgkang/AI-health/discussions/1
