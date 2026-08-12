@@ -46,6 +46,8 @@ AI-health wiki에서는 용어, 개념, 필요성, 효과, 방법 등을 알 수
 ### 📞 지원 및 소통
 * [AI-health README] https://github.com/etritgkang/AI-health
 * [AI-health 무병장수 100세 건강 생활을 위한 Discussions] https://github.com/etritgkang/AI-health/discussions/1
+* [AI-health 카페] https://cafe.naver.com/ledc
+* [라이팅랩스] https://sites.google.com/view/lightinglabs
 
 # 📢 [프로젝트 이름] Streamlit 서비스 포털
 
