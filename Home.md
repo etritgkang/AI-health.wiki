@@ -49,10 +49,6 @@ AI-health wiki에서는 용어, 개념, 필요성, 효과, 방법 등을 알 수
 * [AI-health 카페] https://cafe.naver.com/ledc
 * [라이팅랩스] https://sites.google.com/view/lightinglabs
 
-# 📢 [프로젝트 이름] Streamlit 서비스 포털
-
-이 공간은 우리 서비스의 핵심 비전, 표준 문서, 그리고 개발 파트너사와의 협업 가이드라인을 보관하는 공식 위키입니다.
-
 ---
 
 
