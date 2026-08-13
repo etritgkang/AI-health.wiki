@@ -18,6 +18,8 @@
    
 3. 초고령 사회에 65세 고령 노인 시니어들이 만성질환 및 건강에 대한 정보로 건강수명을 연장하기 위한 노력을 할 수 있도록 도움을 주고 싶습니다.
 
+* [AI-health README] https://github.com/etritgkang/AI-health
+
 ---
 
 ## 1. AI health 시각화 대시보드란?
@@ -30,7 +32,11 @@
  
 <br>   
    
-* **대상**: 고혈압, 당뇨, 이상지질혈증(콜레스테롤), 치매, 안전손상질환(산업재해), 근골결계 
+* **대상**: 만성질환 고혈압, 당뇨, 이상지짛혈증(콜레스테롤), 치매, 안전손상질환, 근골격계
+
+<br>   
+   
+* [AI-health Streamlit] https://share.streamlit.io/user/etritgkang
 
 <br>   
    
@@ -62,6 +68,9 @@
 개발이 과정에서 기술 스택이 추가, 변경, 삭제될 수 있습니다. 
 
 
+<br>   
+   
+
 ## 4. 고려사항 및 컴플라이언스 (Compliance)
 > 좋은 일하고 사회적 문제를 방지하기 위한 사항들  
 
@@ -72,6 +81,8 @@
 <br>   
 
 🟢 **난제 해결 : 인류가 과학적으로 아직 해결하지 못한 문제 해결을 목표로 설정** \
+
+* [AI-health Discussions] https://github.com/etritgkang/AI-health/discussions/1
 
 <br>   
 
