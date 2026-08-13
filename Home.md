@@ -8,12 +8,8 @@
 
 <br>   
 
-<span style="color: green;">   해결하여야 할 난제 </span> 
-
 1. 무병장수 100세 이상 건강을 위한 정보, 이슈, 토론, 해결하여야 할 난제, AI 데이터 분석 예측 기술을 개발합니다.  
  
- 
-
 <br>   
    
 2. 해결하는 과정을 응원하고, 난제를 해결하는 데 도움이 되고, 초고령사회 노년 시니어 건강을 위해 함께 하길 희망합니다.   
@@ -23,8 +19,10 @@
 
 ---
 
-<span style="color: #1e7e34;">✓ Streamlit 자동 배포 완료</span>
-
+<span style="color: green;">   해결하여야 할 난제 </span> \
+<span style="color: #1e7e34;">✓ Streamlit 자동 배포 완료</span> \
+<span style="color: #0056b3;">**100세 건강 데이터 분석 프로젝트**</span> \
+<span style="color: #b30000;">⚠️ 주의: API 비밀키는 절대로 유출 금지</span>
 
 ## 1. AI health 시각화 대시보드란?
 
@@ -45,6 +43,42 @@
 > 여기에 Streamlit 앱의 동작 방식이나 데이터 흐름을 보여주는 **그림(이미지)을 마우스로 드래그 앤 드롭**하여 넣으세요! 
 
 ---
+
+
+<span style="color: green;">   해결하여야 할 난제 </span> \
+<span style="color: #1e7e34;">✓ Streamlit 자동 배포 완료</span> \
+<span style="color: #0056b3;">**100세 건강 데이터 분석 프로젝트**</span> \
+<span style="color: #b30000;">⚠️ 주의: API 비밀키는 절대로 유출 금지
+
+
+🟢 **해결하여야 할 난제**
+✅ **Streamlit 자동 배포 완료**
+🔷 **100세 건강 데이터 분석 프로젝트**
+🚨 **주의: API 비밀키는 절대로 유출 금지**
+
+$$ \color{green}{해결하여야할난제} $$ \
+$$ \color{teal}{✓\ Streamlit\ 자동\ 배포\ 완료} $$  \
+$$ \color{blue}{\textbf{100세 건강 데이터 분석 프로젝트}} $$ \
+$$ \color{blue}{\textbf{건강, 사랑, 행복}} $$ \
+$$ \color{red}{⚠️    \ 주의:\ API\ 비밀키는\ 절대로\ 유출\ 금지} $$
+
+$ \color{green}{\text{해결하여야 할 난제}} $
+
+$ \color{teal}{\text{✓ Streamlit 자동 배포 완료}} $
+
+$ \color{blue}{\textbf{100세 건강 데이터 분석 프로젝트}} $
+
+$ \color{red}{\text{⚠️ 주의: API 비밀키는 절대로 유출 금지}} $
+
+
+
+
+
+
+```
++ ✓ Streamlit 자동 배포 완료 (녹색으로 표시됨)
+- ⚠️ 주의: API 비밀키는 절대로 유출 금지 (빨간색으로 표시됨)
+```
 
 AI-health wiki에서는 용어, 개념, 필요성, 효과, 방법 등을 알 수 있습니다.
 
