@@ -101,58 +101,54 @@ $$ \color{red}{주의:\ API\ 비밀키\ 및\ 개인정보\ 절대\ 유출\ 금�
 <br>
 
 
-안녕하세요! 초고령 사회 노년 시니어 건강을 위해 데이터 기반 AI 예측 기술을 개발하는 공식 포털입니다.
+65세이상 인구가 전체 인구의 20%를 초과하는 초고령 사회에 돌입하였습니다. 노년 시니어 건강을 위해 데이터 기반 AI 예측 기술을 개발하기 위하여 AI-health wiki에서 용어, 개념, 필요성, 효과, 방법 등을 만들어 가고 있습니다. 
 
 
-
-AI-health wiki에서는 용어, 개념, 필요성, 효과, 방법 등을 알 수 있습니다.
+일부 내용은 부족하거나 오류가 있을 수 있습니다. 수정, 삭제, 추가할 사항이 있으면 언제라고 말씀해 주세요.
 
 ### AI-health의 목표
-* [[홈페이지 바로가기|Home]]
+* [[깃허브 WiKi 홈페이지 바로가기|Home]]
 
 ### AI-health 데이터
 * [[서비스 소개|Service-Introduction]]
+  - 작성중
+
 * [[앱 구동 및 설치 가이드|Setup-Guide]]
+  - 작성중
 
 ### AI-health 표준 용어
-* [[표준 용어 사전|Glossary]]
+* [[표준 용어|Glossary]]
+  - 작성중
+
 * [[API 사용법 명세서|API-Specification]]
+  - 작성중
 
 ### 📞 지원 및 소통
 * [AI-health README] https://github.com/etritgkang/AI-health
 * [AI-health Discussions] https://github.com/etritgkang/AI-health/discussions/1
 * [AI-health Streamlit] https://share.streamlit.io/user/etritgkang
 * [AI-health 카페] https://cafe.naver.com/ledc
+* [AI-health 블로그] https://blog.naver.com/lightingservice
 * [라이팅랩스] https://sites.google.com/view/lightinglabs
 
 ---
 
 
 ### 🗺️ 빠른 이동
-더 자세한 기술 정보나 실행 방법은 **우측 사이드바 메뉴**를 클릭하여 확인해 주시기 바랍니다.
-
-```
-+ ✓ Streamlit 자동 배포 완료 (녹색으로 표시됨)
-- ⚠️ 주의: API 비밀키는 절대로 유출 금지 (빨간색으로 표시됨)
-```
+더 자세한 기술 정보나 실행 방법은 **우측 사이드바 메뉴**를 클릭하여 확인할 수 있도록 작성하고 있습니다.
 
 ```diff
-+ 해결하여야 할 난제
-+ ✓ Streamlit 자동 배포 완료
-+ 100세 건강 데이터 분석 프로젝트
-- ⚠️ 주의: API 비밀키는 절대로 유출 금지
++ 고민 사항
++ ✓ 공공데이터 활용 건강 유지를 위한 AI 데이터 코딩을 하면서 느낀 점은 예상하지 못하게 준수하여야 할 부분이 있다는 것입니다.
++ 준수하여야 할 부분을 검토하였으나, 아직도 발견하지 못한 부분도 있을 수 있습니다. 
+- ⚠️ 경제적 이익 만을 위한 개발이 아닌 모두의 무병장수 만수무강 100세이상 건강을 위한 것이 우선합니다. 
 ```
 
 ---
-<br>
 
-$$ \color{red}{\Large\textbf{🚨 주의: API 비밀키는 절대로 외부 유출 금지}} $$
+$$ \color{red}{\Large\textbf{🚨 주의: 2026년 8월 처음으로 작성하기 시작하여 아직 완성되지 않은 WiKi 입니다.}} $$
 
-<br>
+$$ \color{blue}{\Large\textbf{🗺️ 부족한 내용, 추가, 수정, 삭제할 사항이 있으면 언제라고 말씀해 주세요}} $$
+
 ---
-
-$$ \color{blue}{\Large\textbf{🗺️ 100세 건강 데이터 분석 및 예측 프로젝트}} $$
-
-<br>
-
 
