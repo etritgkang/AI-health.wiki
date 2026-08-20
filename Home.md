@@ -147,11 +147,6 @@ $$ \color{red}{주의:\ API\ 비밀키\ 및\ 개인정보\ 절대\ 유출\ 금�
 ### 📞 지원 및 소통
 * [AI-health README] https://github.com/etritgkang/AI-health
 * [AI-health Discussions] https://github.com/etritgkang/AI-health/discussions/1
-* [AI-health Streamlit] https://share.streamlit.io/user/etritgkang
-
-* [AI-health 카페] https://cafe.naver.com/ledc
-* [AI-health 블로그] https://blog.naver.com/lightingservice
-* [라이팅랩스] https://sites.google.com/view/lightinglabs
 
 ---
 
